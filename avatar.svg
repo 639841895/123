@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
-  <circle cx="110" cy="110" r="110" fill="#175e59"/>
-  <circle cx="110" cy="86" r="34" fill="#ffffff" opacity="0.92"/>
-  <path d="M48 196 C56 152 82 138 110 138 C138 138 164 152 172 196 Z" fill="#ffffff" opacity="0.92"/>
-  <text x="110" y="212" font-size="14" text-anchor="middle" fill="#ffffff" opacity="0.85">头像占位图</text>
-</svg>
