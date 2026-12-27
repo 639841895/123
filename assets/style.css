@@ -1,0 +1,251 @@
+/* ==========================================================
+   光程个人主页 · 全站共享样式
+   四页（index / about / projects / contact）共同引用
+   ========================================================== */
+
+:root {
+  --primary: #175e59;        /* 主色：深青 */
+  --primary-dark: #0f4541;    /* 主色加深 */
+  --accent: #e8943a;         /* 强调色：暖橙 */
+  --bg: #f6f8f7;
+  --card: #ffffff;
+  --text: #23302e;
+  --muted: #5c6b68;
+  --line: #e2e9e7;
+  --radius: 12px;
+  --shadow: 0 2px 10px rgba(23, 94, 89, 0.10);
+}
+
+* { box-sizing: border-box; }
+
+img { max-width: 100%; height: auto; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ---------- 顶部导航 ---------- */
+.site-header {
+  background: var(--primary);
+  box-shadow: var(--shadow);
+}
+
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 16px;
+}
+
+.brand {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  display: block;
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.nav-links a:hover { background: var(--primary-dark); color: #fff; }
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ---------- 页面主体 ---------- */
+main { padding: 28px 0 40px; }
+
+.page-title {
+  font-size: 26px;
+  color: var(--primary-dark);
+  margin: 0 0 6px;
+}
+
+.page-subtitle {
+  color: var(--muted);
+  margin: 0 0 22px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 19px;
+  color: var(--primary-dark);
+  margin: 0 0 12px;
+  border-left: 4px solid var(--accent);
+  padding-left: 10px;
+}
+
+/* ---------- 首页横幅 ---------- */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+}
+
+.hero-info { min-width: 0; flex: 1; }
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  object-fit: cover;
+}
+
+.hero-info h1 { font-size: 24px; margin: 0 0 6px; }
+
+.hero-info .meta { color: var(--muted); margin: 2px 0; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+
+.tag {
+  background: #eef4f3;
+  color: var(--primary);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 14px;
+}
+
+/* ---------- 卡片网格 ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.project-card .tag-line {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project-card a.more {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project-card a.more:hover { color: var(--accent); }
+
+/* ---------- 时间线 ---------- */
+.timeline { list-style: none; margin: 0; padding: 0; }
+
+.timeline li {
+  position: relative;
+  padding: 0 0 18px 22px;
+  border-left: 2px solid var(--line);
+  margin-left: 8px;
+}
+
+.timeline li:last-child { padding-bottom: 0; }
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.timeline .stage {
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+/* ---------- 联系方式 ---------- */
+.contact-list { list-style: none; margin: 0; padding: 0; }
+
+.contact-list li {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.contact-list li:last-child { border-bottom: none; }
+
+.contact-list a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.contact-list a:hover { color: var(--accent); }
+
+/* ---------- 页脚 ---------- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: #fff;
+  padding: 18px 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ---------- 窄屏（约 375px）适配 ---------- */
+@media (max-width: 400px) {
+  .nav-bar { flex-direction: column; align-items: stretch; gap: 10px; }
+  .nav-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    gap: 6px;
+  }
+  .nav-links a { padding: 6px 8px; font-size: 13px; text-align: center; }
+  .avatar { width: 78px; height: 78px; }
+  .page-title { font-size: 22px; }
+  .card { padding: 16px; }
+  .card h2 { font-size: 17px; }
+  main { padding: 18px 0 30px; }
+  .tags { gap: 6px; }
+  .tag { font-size: 13px; padding: 3px 10px; }
+}
