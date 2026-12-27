@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>项目作品 · 光程个人主页</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar container">
+      <a class="brand" href="index.html">光程个人主页</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">个人介绍</a></li>
+        <li><a href="projects.html" class="active">项目作品</a></li>
+        <li><a href="contact.html">联系方式</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">项目作品</h1>
+    <p class="page-subtitle">这里展示《Python 程序设计》课程中完成的实验作品，每一项都写明任务、方法与实际运行结果。</p>
+
+    <section class="card project-card">
+      <h2>代表作：运动记录与政策文本词频统计词云</h2>
+      <img src="assets/lab4_policy.png" alt="政策文本词云截图：农村、乡村、农业、建设等词字号较大">
+      <p class="tag-line">类型：组合数据类型 · 文本统计与可视化 · Python 实验</p>
+      <p><strong>任务与目标：</strong>读取两段中文文本（一段个人运动记录、一段政策文本），分词后统计词语出现次数，找出高频词，并生成可视化词云图，检验词典计数与去重逻辑是否正确。</p>
+      <p><strong>完成方法：</strong>用列表保存分词结果，用字典累加词频（词不存在时初始化为 1，存在则加 1），用集合完成关键词去重；调用 jieba 分词、wordcloud 与 matplotlib 生成词云，分别对两段文本各跑一遍并核对高频词。</p>
+      <p><strong>本人贡献：</strong>独立完成分词、词频统计、词云生成的全部代码，整理两个文本文件作为输入，并调整词云字号与配色使高频词清晰可读。</p>
+      <p><strong>实际成果：</strong>两段文本均成功输出词频排序与词云图，运动记录中“跑步”出现次数最多，政策文本中“农村、乡村、农业、建设、推进”等词排在前列，与人工阅读印象一致。</p>
+      <p>另一段运动记录词云如下：</p>
+      <img src="assets/lab4_sports.png" alt="运动记录词云截图：跑步字号最大，其次为篮球、游泳">
+    </section>
+
+    <section class="card">
+      <h2>Python 课程实验</h2>
+      <div class="grid">
+        <div class="card project-card">
+          <img src="assets/lab1_flag.png" alt="Turtle 绘制的五星红旗，旗面 300×200">
+          <p><strong>实验一：五星红旗绘制与缩放</strong></p>
+          <p class="tag-line">基本语法元素 · Turtle 绘图。输入单位长度 u，按国旗长宽比绘制旗面与五颗星，u=20 时五星等比例放大。</p>
+        </div>
+        <div class="card project-card">
+          <img src="assets/lab2_scores.png" alt="成绩分级统计控制台截图：五名学生成绩，及格 4 人">
+          <p><strong>实验二：成绩分级与及格人数统计</strong></p>
+          <p class="tag-line">分支与循环。逐门输入成绩，按区间划分为优、良、中、及格、不及格，循环累加总分并统计及格人数。</p>
+        </div>
+        <div class="card project-card">
+          <img src="assets/lab3_cart.png" alt="文具购物满减结算控制台截图：原价 19 元，实付 19 元">
+          <p><strong>实验三：文具购物与满减结算</strong></p>
+          <p class="tag-line">函数与代码复用。用函数封装小计、小计累加与满减判断，按满 20 减 2 规则计算实付金额。</p>
+        </div>
+        <div class="card project-card">
+          <img src="assets/lab4_policy.png" alt="政策文本词云截图">
+          <p><strong>实验四：词频统计与词云绘制</strong></p>
+          <p class="tag-line">组合数据类型。列表、集合、字典配合完成分词去重与词频统计，生成两段文本的词云图（详见上方代表作）。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 xy · 昆明理工大学 · Python 程序设计期末大作业</p>
+  </footer>
+</body>
+</html>
